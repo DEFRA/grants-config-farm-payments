@@ -1,5 +1,11 @@
 # grants-config-farm-payments
 
+## 1.12.0
+
+### Minor Changes
+
+- 2d758c1: FGP-1376 - Add GAS Agreement Definition and Payment Definition for FPTT (frps-private-beta)
+
 ## 1.11.3
 
 ### Patch Changes
