@@ -1,5 +1,11 @@
 # grants-config-farm-payments
 
+## 1.12.1
+
+### Patch Changes
+
+- d4036ac: FGP-1706 - Use the case-aware route when caseworkers view FPTT (frps-private-beta) GAS agreements
+
 ## 1.12.0
 
 ### Minor Changes
